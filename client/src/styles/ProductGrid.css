@@ -1,0 +1,12 @@
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px 0 24px 0; /* Más espacio arriba para el navbar */
+  width: 70%;
+  margin-top: 64px; /* Ajusta según la altura de tu navbar */
+  box-sizing: border-box;
+  position: absolute;
+  top: 102px;
+}
